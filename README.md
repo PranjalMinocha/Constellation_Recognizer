@@ -1,5 +1,7 @@
 # Constellation Recognizer
 
+**[Open the live demo](https://constellation-recognizer.vercel.app/)**
+
 Computer vision project from the Physics and Astronomy Club, IIT Roorkee. The browser demo thresholds a star image, groups connected bright regions, selects three candidate stars and compares their triangle geometry with five references: **Orion, Gemini, Scorpius, Ursa Major and Ursa Minor**.
 
 ## Interactive demo

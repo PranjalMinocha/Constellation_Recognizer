@@ -1,0 +1,157 @@
+{
+  "threshold": 80,
+  "minArea": 4,
+  "templates": [
+    {
+      "name": "Gemini",
+      "file": "samples/gemini.jpg",
+      "width": 498,
+      "height": 339,
+      "angles": [
+        43.04575042373905,
+        51.91325720907439,
+        85.04099236718658
+      ],
+      "points": [
+        {
+          "x": 214.0408163265306,
+          "y": 267.9591836734694,
+          "area": 98
+        },
+        {
+          "x": 390.4111111111111,
+          "y": 246.92222222222222,
+          "area": 90
+        },
+        {
+          "x": 209.08695652173913,
+          "y": 114.0,
+          "area": 46
+        }
+      ],
+      "detectedCount": 32,
+      "sourceSha256": "da66e635e42d101ffc48b16e7977321bc86e3e4a09617e12094a0aa0d5d4c411"
+    },
+    {
+      "name": "Orion",
+      "file": "samples/orion.jpg",
+      "width": 720,
+      "height": 900,
+      "angles": [
+        11.917761243436532,
+        29.846579829688277,
+        138.2356589268752
+      ],
+      "points": [
+        {
+          "x": 436.9749430523918,
+          "y": 767.2984054669704,
+          "area": 439
+        },
+        {
+          "x": 94.66137566137566,
+          "y": 213.84656084656083,
+          "area": 378
+        },
+        {
+          "x": 259.5235294117647,
+          "y": 671.285294117647,
+          "area": 340
+        }
+      ],
+      "detectedCount": 283,
+      "sourceSha256": "15ab5c30a06f53c6f8d73ccedb1a62ba601a72b12f87bec9af0bc2bb40228561"
+    },
+    {
+      "name": "Scorpius",
+      "file": "samples/scorpius.jpg",
+      "width": 498,
+      "height": 339,
+      "angles": [
+        17.168443520381594,
+        27.789226614486548,
+        135.04232986513185
+      ],
+      "points": [
+        {
+          "x": 278.64150943396226,
+          "y": 111.0754716981132,
+          "area": 53
+        },
+        {
+          "x": 189.0,
+          "y": 186.71428571428572,
+          "area": 35
+        },
+        {
+          "x": 115.0,
+          "y": 180.5,
+          "area": 26
+        }
+      ],
+      "detectedCount": 57,
+      "sourceSha256": "777d356dcb8da1372ea26e7581edb37f1fa9319ecc0c8c9bee698211764f2d94"
+    },
+    {
+      "name": "Ursa Major",
+      "file": "samples/ursa-major.jpg",
+      "width": 1280,
+      "height": 1607,
+      "angles": [
+        5.1469143422179355,
+        17.183347578575265,
+        157.6697380792068
+      ],
+      "points": [
+        {
+          "x": 971.9554937413074,
+          "y": 1060.5702364394992,
+          "area": 719
+        },
+        {
+          "x": 658.6013628620102,
+          "y": 562.9352640545145,
+          "area": 587
+        },
+        {
+          "x": 627.9982014388489,
+          "y": 387.00359712230215,
+          "area": 556
+        }
+      ],
+      "detectedCount": 1688,
+      "sourceSha256": "d223857a4281f8d8f9c8b5cdaed704d8d821667f0e1e4ad5a2503f1b3468ca29"
+    },
+    {
+      "name": "Ursa Minor",
+      "file": "samples/ursa-minor.jpg",
+      "width": 498,
+      "height": 339,
+      "angles": [
+        20.44424803311077,
+        27.56870110650652,
+        131.98705086038274
+      ],
+      "points": [
+        {
+          "x": 482.57142857142856,
+          "y": 308.3265306122449,
+          "area": 49
+        },
+        {
+          "x": 246.55555555555554,
+          "y": 66.06666666666666,
+          "area": 45
+        },
+        {
+          "x": 292.1842105263158,
+          "y": 218.31578947368422,
+          "area": 38
+        }
+      ],
+      "detectedCount": 28,
+      "sourceSha256": "e839c636455ac48e8b8ea77f51e34a93a3f1b37c8bff42d89447b7dd54ba080a"
+    }
+  ],
+  "evaluation": "Templates are derived from the displayed reference images. Self-matches are not independent validation."
+}
